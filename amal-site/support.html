@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amal • Support</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="./dialogs/dialog.css" />
+</head>
+<body>
+
+<main class="container" >
+  <section class="hero">
+    <div class="inner">
+      <h1 class="h1">You Are Not Alone</h1>
+      <p>A safe space for emotional support, guidance, and meaningful help for Gaza's recovery journey.</p>
+      <a class="btn" href="share.html">Share Your Story</a>
+    </div>
+  </section>
+
+
+
+  <section class="section">
+    <h2 class="section-title">Emotional Support</h2>
+    <div class="grid-3">
+      <div class="tile">
+        <img src="assets/icons/send.svg" alt="">
+        <h3>Send Hope</h3>
+        <p>Light a virtual candle of hope for families in need.</p>
+      </div>
+      <div class="tile">
+        <img src="assets/icons/standwithyou.svg" alt="">
+        <h3>Stand With You</h3>
+        <p>Join solidarity groups and collective healing sessions.</p>
+      </div>
+      <div class="tile">
+        <img src="assets/icons/supportms.svg" alt="">
+        <h3>Support Message</h3>
+        <p>Write a personal letter of encouragement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Support Resources</h2>
+    <div class="grid-4">
+      <div class="tile-4">
+        <div class="card-icon">
+          <img src="assets/icons/mental.svg" alt="">
+        </div>
+        <div class="info-card"> 
+          <h3>Mental Health</h3>
+          <p>Connect with trauma-informed counselors and specialists.</p>
+          <button class="btn secondary open-btn" data-file="dialogs/mentalDialog.html"  type="button" >View Resource</button>
+        </div>
+      </div>
+      <div class="tile-4">
+        <div class="card-icon">
+          <img src="assets/icons/healing.svg" alt="">
+        </div>
+        <div class="info-card">
+          <h3>Healing Guides</h3>
+          <p>Step-by-step toolkits for coping with loss and rebuilding.</p>
+          <button class="btn secondary open-btn" data-file="dialogs/healingDialog.html"  type="button">View Resource</button>
+        </div>
+      </div>
+      <div class="tile-4">
+        <div class="card-icon">
+          <img src="assets/icons/emergency.svg" alt="">
+        </div>
+        <div class="info-card">
+          <h3>Emergency</h3>
+          <p>Direct hotlines for medical and civil defense needs.</p>
+          <button class="btn secondary open-btn" data-file="dialogs/emergencyDialog.html"  type="button" >View Resource</button>
+        </div>
+      </div>
+      <div class="tile-4">
+        <div class="card-icon">
+          <img src="assets/icons/trusted.svg" alt="">
+        </div>
+        <div class="info-card">
+          <h3>Trusted NGOs</h3>
+          <p>A curated list of verified aid
+            organizations.</p>
+            <button class="btn secondary open-btn" data-file="dialogs/trustedDialog.html" type="button" >View Resource</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section grid-2">
+    <div class="card pad-lg view" style=" background: rgba(255,255,255,.65); border-radius: 22px;">
+      <img src="assets/icons/donate.svg" alt="">
+      <h2 class="section-title">Financial Support Organizations</h2>
+      <p class="small muted" style="margin-top:0; line-height:1.7;">
+        Connecting familles with direct financial aid and rellef founds.
+      </p>
+      <button class="btn open-btn" data-file="dialogs/financialDialog.html" type="button" >View Organizations</button>
+    </div>
+
+    <div class="card pad-lg view" style=" background: rgba(255,255,255,.65); border-radius: 22px; ">
+      <div class="row">
+        <img src="assets/icons/request.svg" alt="">
+        <span class="tag">SECURE &amp; PRIVATE</span>
+      </div>
+      <h2 class="section-title">Food Aid Organizations</h2>
+      <p class="small muted" style="margin-top:10px; line-height:1.7;">
+        Ensuring access to essential food supplies and nutritional
+        assistance.
+      </p>
+      <!-- <button class="btn secondary open-btn" data-file="dialogs/mentalDialog.html"  type="button" >View Resource</button> -->
+      <button class="btn secondary open-btn" data-file="dialogs/foodAidDialog.html" style="border: 2px solid #63E963 ;" type="button">Browse Resources</button>
+    </div>
+  </section>
+
+  <section class="section card pad-lg" style="background: rgba(47,226,67,.10); border-color: rgba(47,226,67,.18); text-align:center;">
+    <h2 class="section-title">“Even a small act of support can make a difference.”</h2>
+    <p class="small muted" style="margin-top:0;">Our community grows stronger when we share our stories and lift each other up.</p>
+    <div style="display:flex; gap: 10px; justify-content:center; flex-wrap: wrap; margin-top: 14px;">
+      <a class="btn" href="home.html">Read Stories</a>
+      <a class="btn secondary" href="share.html">Share a Story</a>
+    </div>
+  </section>
+</main>
+<div id="modal-container">
+
+</div>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/dialog.js"></script>
+</body>
+</html>
